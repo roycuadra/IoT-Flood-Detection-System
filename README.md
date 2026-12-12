@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25121026.svg)](https://doi.org/10.5281/zenodo.25121026)
+
 # IoT-Based Flood Detection System with Blynk
 
 > **Updated:** Removing OLED Functionalities
