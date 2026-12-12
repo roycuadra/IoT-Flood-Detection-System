@@ -1,16 +1,55 @@
 cff-version: 1.2.0
-message: "If you use this software in your research, please cite it."
+
+message: "If you use this software in your research, please cite it using the following metadata."
+
 title: "IoT-Based Flood Detection System"
-authors:
-  - family-names: "Cuadra"
-    given-names: "Roy"
+
 type: software
-license: Apache-2.0
+
+authors:
+  - given-names: "Roy"
+    family-names: "Cuadra"
+    orcid: "https://orcid.org/0009-0007-0825-686X"
+
+doi: "10.5281/zenodo.25121027"
+
+version: "1.0.0"
+
+date-released: "2026-12-12"
+
+abstract: >
+  An open-source, low-cost Internet of Things (IoT) prototype
+  for flood detection and water level monitoring using
+  ESP8266, HC-SR04 ultrasonic sensing, and the Blynk IoT
+  platform. The system provides water level threshold
+  indicators, audible alerts, and remote monitoring.
+  Intended for educational use, hardware prototyping,
+  environmental monitoring, and experimental disaster
+  risk reduction research. This system is not intended
+  to replace certified flood early warning systems.
+
 repository-code: "https://github.com/roycuadra/IoT-Flood-Detection-System"
+
+repository-artifact: "https://doi.org/10.5281/zenodo.25121027"
+
+license: Apache-2.0
+
 keywords:
   - Internet of Things
+  - IoT
   - Flood Detection
+  - Flood Monitoring
   - Water Level Monitoring
   - Disaster Risk Reduction
+  - Disaster Management
+  - Early Warning Systems
   - ESP8266
+  - HC-SR04
   - Ultrasonic Sensor
+  - Environmental Monitoring
+  - Embedded Systems
+  - Climate Adaptation
+  - Open-Source Software
+  - Low-Cost IoT
+  - Remote Monitoring
+  - Philippines
